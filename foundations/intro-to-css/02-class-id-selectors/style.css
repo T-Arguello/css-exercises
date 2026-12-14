@@ -1,7 +1,7 @@
 /* Add CSS Styling */
 
 .p,
-cooler {
+.cooler {
     background-color: lightpink;
     font-family: Verdana, "DejaVu Sans", sans-serif;
 }
@@ -11,4 +11,6 @@ cooler {
     font-size: 32px;
 }
 
-
+.cooler {
+    font-size: 24px;
+}
